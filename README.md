@@ -1,3 +1,7 @@
+[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/qingwaUU/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/qingwaUU/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+
 # Sum up 29 November's world news in one image
 
 Entry for make.fun `news-image-20261129` ($100). The program is `main.ts`
@@ -44,7 +48,7 @@ News checked against reporting of 28–29 November 2026 (The Straits Times
 "While You Were Sleeping", The Manila Times, Qatar Tribune world desk,
 same-day news roundups; Davis Cup and Brentford results via same-day sports
 coverage; Cloud One via Reuters 27 Nov; Macy's via CNN / NYC Mayor's Office /
-AP). Image: 1024×1024, JPEG bytes in `entry.png`, 347,031 bytes (limit
+AP). Image: 1024×1024, JPEG bytes in `entry.png`, 295,989 bytes (limit
 1 MiB).
 
 ## Run locally
